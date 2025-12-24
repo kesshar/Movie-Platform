@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorites</title>
+    <link rel="stylesheet" href="css/favorites.css">
+</head>
+
+<body>
+
+    <nav class="flex">
+        <div class="logo">
+            <h1>MovieWorld</h1>
+        </div>
+        <ul class="nav-links flex">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="watchlist.html">Watchlist</a></li>
+            <li><a href="favorites.html">Favorites</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Genres</a>
+                <div class="dropdown-content">
+                    <a href="#" class="item">Action</a>
+                    <a href="#" class="item">Comedy</a>
+                    <a href="#" class="item">Drama</a>
+                    <a href="#" class="item">Horror</a>
+                    <a href="#" class="item">Science Fiction</a>
+                    <a href="#" class="item">Romance</a>
+                </div>
+            </li>
+        </ul>
+        <div class="search">
+            <input type="text" class="search-bar" placeholder="Find your favourite movies!">
+            <button class="search-button">Search</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="favorites">
+            <h2 id="favorites-heading">Your Favorites</h2>
+            <p id="empty">Add movies to your favorites to get started.</p>
+            <div class="movies-grid">
+                <div class="movie-card"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/favorites.js" type="module"></script>
+</body>
+
+</html>
